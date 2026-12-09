@@ -1,1 +1,1 @@
-# acme-demo-config.
+# acme-demo-config
